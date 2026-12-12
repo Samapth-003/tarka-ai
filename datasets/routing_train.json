@@ -1,0 +1,10 @@
+{
+  "equation":["solve a linear equation","find the unknown x value","isolate the variable","calculate x in my equation","solve for x","find a linear root"],
+  "arithmetic":["add these values","sum the numbers","calculate a ratio","multiply the quantities","compute the product","total the amounts"],
+  "logic":["does this imply the proposition","prove a logical conclusion","check entailment","infer from boolean clauses","test a logical implication","is this statement entailed"],
+  "optimize":["maximize profit under constraints","minimize total expense under bounds","find an optimal allocation","solve the integer program","optimize the objective","satisfy the constraints"],
+  "search":["find the shortest route","plan a route between places","compute the lowest cost path","search the graph","navigate between nodes","reach the destination"],
+  "bayes":["update a prior probability","estimate posterior probability","perform bayesian inference","apply bayes rule","compute a posterior from evidence","update odds using likelihoods"],
+  "verify":["verify the supporting evidence","validate the citations","check mandatory claims","confirm a sourced requirement","review the evidence","inspect claim verdicts"],
+  "rank":["rank my alternatives","choose between options","compare suppliers","recommend a provider","select the best candidate","prioritize choices by scores"]
+}

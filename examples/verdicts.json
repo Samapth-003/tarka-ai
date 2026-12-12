@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "kind": "pramaan_verdicts",
+  "verdicts": [
+    {
+      "claim_id": "aster-cost",
+      "claim": {
+        "subject": "Aster",
+        "period": "2026-Q4",
+        "metric": "monthly cost",
+        "unit": "INR",
+        "operator": "lte",
+        "value": "8000"
+      },
+      "status": "supported",
+      "citations": [
+        {
+          "source_id": "aster-service-spec",
+          "publisher": "Aster Hosting",
+          "url": "https://aster.example/service-spec",
+          "quote": "Aster | 2026-Q4 | monthly cost | 7000 | INR",
+          "location": {
+            "line": 2
+          },
+          "observed_value": "7000",
+          "relation": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "aster-uptime",
+      "claim": {
+        "subject": "Aster",
+        "period": "2026-Q4",
+        "metric": "availability",
+        "unit": "percent",
+        "operator": "gte",
+        "value": "99.9"
+      },
+      "status": "supported",
+      "citations": [
+        {
+          "source_id": "aster-service-spec",
+          "publisher": "Aster Hosting",
+          "url": "https://aster.example/service-spec",
+          "quote": "Aster | 2026-Q4 | availability | 99.95 | percent",
+          "location": {
+            "line": 3
+          },
+          "observed_value": "99.95",
+          "relation": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "aster-setup",
+      "claim": {
+        "subject": "Aster",
+        "period": "2026-Q4",
+        "metric": "setup",
+        "unit": "hours",
+        "operator": "lte",
+        "value": "4"
+      },
+      "status": "conflicting",
+      "citations": [
+        {
+          "source_id": "aster-service-spec",
+          "publisher": "Aster Hosting",
+          "url": "https://aster.example/service-spec",
+          "quote": "Aster | 2026-Q4 | setup | 4 | hours",
+          "location": {
+            "line": 4
+          },
+          "observed_value": "4",
+          "relation": "supports"
+        },
+        {
+          "source_id": "deployment-audit",
+          "publisher": "Example Deployment Lab",
+          "url": "https://audit.example/aster-deployment",
+          "quote": "Aster | 2026-Q4 | setup | 5 | hours",
+          "location": {
+            "line": 1
+          },
+          "observed_value": "5",
+          "relation": "contradicts"
+        }
+      ]
+    },
+    {
+      "claim_id": "aster-backup",
+      "claim": {
+        "subject": "Aster",
+        "period": "2026-Q4",
+        "metric": "backup retention",
+        "unit": "days",
+        "operator": "gte",
+        "value": "30"
+      },
+      "status": "insufficient",
+      "citations": []
+    },
+    {
+      "claim_id": "birch-cost",
+      "claim": {
+        "subject": "Birch",
+        "period": "2026-Q4",
+        "metric": "monthly cost",
+        "unit": "INR",
+        "operator": "lte",
+        "value": "8000"
+      },
+      "status": "supported",
+      "citations": [
+        {
+          "source_id": "birch-service-spec",
+          "publisher": "Birch Hosting",
+          "url": "https://birch.example/service-spec",
+          "quote": "Birch | 2026-Q4 | monthly cost | 6500 | INR",
+          "location": {
+            "line": 2
+          },
+          "observed_value": "6500",
+          "relation": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "birch-uptime",
+      "claim": {
+        "subject": "Birch",
+        "period": "2026-Q4",
+        "metric": "availability",
+        "unit": "percent",
+        "operator": "gte",
+        "value": "99.9"
+      },
+      "status": "contradicted",
+      "citations": [
+        {
+          "source_id": "birch-service-spec",
+          "publisher": "Birch Hosting",
+          "url": "https://birch.example/service-spec",
+          "quote": "Birch | 2026-Q4 | availability | 99.70 | percent",
+          "location": {
+            "line": 3
+          },
+          "observed_value": "99.70",
+          "relation": "contradicts"
+        }
+      ]
+    },
+    {
+      "claim_id": "birch-setup",
+      "claim": {
+        "subject": "Birch",
+        "period": "2026-Q4",
+        "metric": "setup",
+        "unit": "hours",
+        "operator": "lte",
+        "value": "4"
+      },
+      "status": "supported",
+      "citations": [
+        {
+          "source_id": "birch-service-spec",
+          "publisher": "Birch Hosting",
+          "url": "https://birch.example/service-spec",
+          "quote": "Birch | 2026-Q4 | setup | 3 | hours",
+          "location": {
+            "line": 4
+          },
+          "observed_value": "3",
+          "relation": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "birch-backup",
+      "claim": {
+        "subject": "Birch",
+        "period": "2026-Q4",
+        "metric": "backup retention",
+        "unit": "days",
+        "operator": "gte",
+        "value": "30"
+      },
+      "status": "insufficient",
+      "citations": []
+    }
+  ],
+  "summary": {
+    "supported": 4,
+    "contradicted": 1,
+    "conflicting": 1,
+    "insufficient": 2
+  }
+}

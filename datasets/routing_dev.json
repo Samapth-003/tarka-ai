@@ -1,0 +1,5 @@
+[
+ ["please find x","equation"],["sum these amounts","arithmetic"],["logical inference from clauses","logic"],
+ ["minimize objective under constraints","optimize"],["plan the shortest path","search"],["posterior odds","bayes"],
+ ["check citations","verify"],["compare options","rank"],["say hello",null],["solve",null]
+]

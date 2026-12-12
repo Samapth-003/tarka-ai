@@ -1,0 +1,477 @@
+{
+  "kind": "pramaan_verdicts",
+  "schema_version": 2,
+  "verification_id": "fca7367750f946baa18929c23cae8fb0",
+  "as_of": "2026-04-06T09:00:00+05:30",
+  "min_sources": 1,
+  "verdicts": [
+    {
+      "claim_id": "c1",
+      "original": "In FY2025, Nova reported revenue of INR 12 crore.",
+      "span": [
+        0,
+        49
+      ],
+      "claim": {
+        "subject": "Nova",
+        "period": "FY2025",
+        "metric": "revenue",
+        "value": "12",
+        "unit": "INR crore",
+        "operator": "eq",
+        "category": "numeric"
+      },
+      "normalized": {
+        "subject": "nova",
+        "period": "fy2025",
+        "metric": "revenue",
+        "value": "12",
+        "unit": "inr crore",
+        "operator": "eq",
+        "category": "numeric"
+      },
+      "category": "numeric",
+      "verdict": "SUPPORTED",
+      "confidence": null,
+      "citations": [
+        {
+          "source_id": "notice",
+          "publisher": "Nova",
+          "url": "https://nova.example/notice",
+          "sha256": "7e10b56008720981dbb531218f1f6ce5f7d1cd475282c1e28fd2d40d0989404c",
+          "published_at": "2026-04-01T08:00:00Z",
+          "retrieved_at": null,
+          "event_at": null,
+          "effective_at": null,
+          "valid_until": null,
+          "revised_at": null,
+          "authority": 0,
+          "primary": true,
+          "origin": "Nova",
+          "time_status": "active",
+          "quote": "Nova reported revenue of INR 120 million in FY2025.",
+          "location": {
+            "span": [
+              0,
+              51
+            ]
+          },
+          "cluster": "notice",
+          "relation": "supports",
+          "calculation": {
+            "operation": "value",
+            "inputs": [
+              {
+                "metric": "revenue",
+                "period": "FY2025",
+                "unit": "INR million",
+                "value": "120"
+              }
+            ],
+            "result": "12",
+            "unit": "INR crore",
+            "target": "12",
+            "tolerance": "0"
+          }
+        }
+      ],
+      "excluded": [],
+      "top_evidence": [
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              0,
+              51
+            ]
+          },
+          "score": 0.775627
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              52,
+              83
+            ]
+          },
+          "score": 0.26
+        },
+        {
+          "source_id": "review",
+          "location": {
+            "span": [
+              0,
+              37
+            ]
+          },
+          "score": 0.247117
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              84,
+              118
+            ]
+          },
+          "score": 0.242575
+        }
+      ],
+      "source_clusters": 1,
+      "conflicts": [],
+      "limitations": []
+    },
+    {
+      "claim_id": "c2",
+      "original": "Nova offers backup in FY2025.",
+      "span": [
+        50,
+        79
+      ],
+      "claim": {
+        "subject": "Nova",
+        "period": "FY2025",
+        "predicate": "provide",
+        "object": "backup",
+        "negative": false,
+        "category": "relation"
+      },
+      "normalized": {
+        "subject": "nova",
+        "period": "fy2025",
+        "predicate": "provide",
+        "object": "backup",
+        "negative": false,
+        "category": "relation"
+      },
+      "category": "relation",
+      "verdict": "CONFLICTING_EVIDENCE",
+      "confidence": null,
+      "citations": [
+        {
+          "source_id": "notice",
+          "publisher": "Nova",
+          "url": "https://nova.example/notice",
+          "sha256": "7e10b56008720981dbb531218f1f6ce5f7d1cd475282c1e28fd2d40d0989404c",
+          "published_at": "2026-04-01T08:00:00Z",
+          "retrieved_at": null,
+          "event_at": null,
+          "effective_at": null,
+          "valid_until": null,
+          "revised_at": null,
+          "authority": 0,
+          "primary": true,
+          "origin": "Nova",
+          "time_status": "active",
+          "quote": "Nova provides backup in FY2025.",
+          "location": {
+            "span": [
+              52,
+              83
+            ]
+          },
+          "cluster": "notice",
+          "relation": "supports",
+          "nli": {
+            "label": "entailment",
+            "model": "alignment-1",
+            "scores": {
+              "entailment": 0.9999997,
+              "contradiction": 0.0,
+              "neutral": 3e-07
+            }
+          }
+        },
+        {
+          "source_id": "review",
+          "publisher": "Lab",
+          "url": "https://lab.example/nova",
+          "sha256": "ef07559de14e8cceaa27eb82f216e7a8f64954088ca22e056b0cc48befeff782",
+          "published_at": "2026-04-02T08:00:00Z",
+          "retrieved_at": null,
+          "event_at": null,
+          "effective_at": null,
+          "valid_until": null,
+          "revised_at": null,
+          "authority": 0,
+          "primary": false,
+          "origin": "Lab",
+          "time_status": "active",
+          "quote": "Nova does not offer backup in FY2025.",
+          "location": {
+            "span": [
+              0,
+              37
+            ]
+          },
+          "cluster": "review",
+          "relation": "contradicts",
+          "nli": {
+            "label": "contradiction",
+            "model": "alignment-1",
+            "scores": {
+              "entailment": 7e-07,
+              "contradiction": 0.9999993,
+              "neutral": 0.0
+            }
+          }
+        }
+      ],
+      "excluded": [],
+      "top_evidence": [
+        {
+          "source_id": "review",
+          "location": {
+            "span": [
+              0,
+              37
+            ]
+          },
+          "score": 0.799733
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              52,
+              83
+            ]
+          },
+          "score": 0.776541
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              0,
+              51
+            ]
+          },
+          "score": 0.316334
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              84,
+              118
+            ]
+          },
+          "score": 0.268539
+        }
+      ],
+      "source_clusters": 2,
+      "conflicts": [
+        "notice",
+        "review"
+      ],
+      "limitations": []
+    },
+    {
+      "claim_id": "c3",
+      "original": "Nova will double revenue in FY2026.",
+      "span": [
+        80,
+        115
+      ],
+      "claim": {
+        "category": "prediction",
+        "qualifier": "will"
+      },
+      "normalized": {
+        "category": "prediction",
+        "qualifier": "will"
+      },
+      "category": "prediction",
+      "verdict": "NOT_VERIFIABLE",
+      "confidence": null,
+      "citations": [],
+      "excluded": [],
+      "top_evidence": [
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              0,
+              51
+            ]
+          },
+          "score": 0.156
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              52,
+              83
+            ]
+          },
+          "score": 0.104
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              84,
+              118
+            ]
+          },
+          "score": 0.104
+        },
+        {
+          "source_id": "review",
+          "location": {
+            "span": [
+              0,
+              37
+            ]
+          },
+          "score": 0.104
+        }
+      ],
+      "source_clusters": 0,
+      "conflicts": [],
+      "limitations": []
+    },
+    {
+      "claim_id": "c4",
+      "original": "Nova's uptime was at least 99.9% in FY2025.",
+      "span": [
+        116,
+        159
+      ],
+      "claim": {
+        "subject": "Nova",
+        "period": "FY2025",
+        "metric": "uptime",
+        "value": "99.9",
+        "unit": "%",
+        "operator": "gte",
+        "category": "numeric"
+      },
+      "normalized": {
+        "subject": "nova",
+        "period": "fy2025",
+        "metric": "uptime",
+        "value": "99.9",
+        "unit": "%",
+        "operator": "gte",
+        "category": "numeric"
+      },
+      "category": "numeric",
+      "verdict": "REFUTED",
+      "confidence": null,
+      "citations": [
+        {
+          "source_id": "notice",
+          "publisher": "Nova",
+          "url": "https://nova.example/notice",
+          "sha256": "7e10b56008720981dbb531218f1f6ce5f7d1cd475282c1e28fd2d40d0989404c",
+          "published_at": "2026-04-01T08:00:00Z",
+          "retrieved_at": null,
+          "event_at": null,
+          "effective_at": null,
+          "valid_until": null,
+          "revised_at": null,
+          "authority": 0,
+          "primary": true,
+          "origin": "Nova",
+          "time_status": "active",
+          "quote": "Nova's uptime was 99.7% in FY2025.",
+          "location": {
+            "span": [
+              84,
+              118
+            ]
+          },
+          "cluster": "notice",
+          "relation": "contradicts",
+          "calculation": {
+            "operation": "value",
+            "inputs": [
+              {
+                "metric": "uptime",
+                "period": "FY2025",
+                "unit": "%",
+                "value": "99.7"
+              }
+            ],
+            "result": "997/10",
+            "unit": "%",
+            "target": "99.9",
+            "tolerance": "0"
+          }
+        }
+      ],
+      "excluded": [],
+      "top_evidence": [
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              84,
+              118
+            ]
+          },
+          "score": 0.815373
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              0,
+              51
+            ]
+          },
+          "score": 0.357393
+        },
+        {
+          "source_id": "notice",
+          "location": {
+            "span": [
+              52,
+              83
+            ]
+          },
+          "score": 0.332744
+        },
+        {
+          "source_id": "review",
+          "location": {
+            "span": [
+              0,
+              37
+            ]
+          },
+          "score": 0.316112
+        }
+      ],
+      "source_clusters": 1,
+      "conflicts": [],
+      "limitations": []
+    }
+  ],
+  "summary": {
+    "CONFLICTING_EVIDENCE": 1,
+    "NOT_VERIFIABLE": 1,
+    "REFUTED": 1,
+    "SUPPORTED": 1
+  },
+  "methods": [
+    "controlled English",
+    "hybrid retrieval",
+    "exact rational arithmetic",
+    "predicate alignment"
+  ],
+  "versions": {
+    "pramaan": "0.3.0",
+    "nli": "alignment-1"
+  },
+  "limitations": [
+    "Source authenticity is caller supplied.",
+    "No calibrated truth probabilities."
+  ],
+  "duration_ms": 2.356,
+  "errors": []
+}

@@ -1,0 +1,14 @@
+{
+  "objective": "Select a hosting plan under a monthly limit and check the backup route.",
+  "budget": {"calls": 5,"timeout_ms": 5000,"workers": 3},
+  "steps":[
+    {"label":"Calculate limits and find a route","steps":[
+      {"id":"limit","tool":"equation","args":{"a":12,"b":0,"c":96000}},
+      {"id":"route","tool":"search","args":{"algorithm":"beam","width":1,"start":"home","goal":"backup","edges":[["home","dead-end",1],["home","hub",2],["hub","backup",1]]},"fallback":"astar"}
+    ]},
+    {"id":"compare","tool":"rank","after":["route"],"args":{
+      "criteria":[{"id":"cost","direction":"min","weight":2,"max":{"$ref":"limit","field":"x"}},{"id":"uptime","direction":"max","weight":3,"min":"99.9"}],
+      "options":[{"id":"Aster","scores":{"cost":7200,"uptime":"99.98"}},{"id":"Birch","scores":{"cost":6800,"uptime":"99.91"}},{"id":"Cedar","scores":{"cost":8500,"uptime":"99.99"}}]
+    }}
+  ]
+}

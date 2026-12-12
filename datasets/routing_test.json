@@ -1,0 +1,11 @@
+[
+ ["what is the unknown variable","equation"],["obtain x","equation"],
+ ["give me the product of these numbers","arithmetic"],["add my quantities","arithmetic"],
+ ["find a boolean implication","logic"],["do the clauses imply this","logic"],
+ ["optimal integer allocation","optimize"],["maximize my objective","optimize"],
+ ["show the route to the destination","search"],["find a graph path","search"],
+ ["apply bayesian probability","bayes"],["revise my prior odds","bayes"],
+ ["validate these claims","verify"],["check whether this is sourced","verify"],
+ ["which candidate should I choose","rank"],["score these alternatives","rank"],
+ ["send an email",null],["write my essay",null],["find an answer",null],["hello",null]
+]

@@ -1,0 +1,59 @@
+{
+  "question": "Which hosting provider meets the demo budget and availability requirements?",
+  "options": [
+    {
+      "id": "aster",
+      "label": "Aster",
+      "criteria": [
+        {
+          "claim_id": "aster-cost",
+          "label": "Monthly cost at most INR 8,000",
+          "required": true
+        },
+        {
+          "claim_id": "aster-uptime",
+          "label": "Availability of at least 99.9%",
+          "required": true
+        },
+        {
+          "claim_id": "aster-setup",
+          "label": "Setup in four hours or less",
+          "required": false
+        },
+        {
+          "claim_id": "aster-backup",
+          "label": "At least 30 days of backup retention",
+          "required": false,
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "id": "birch",
+      "label": "Birch",
+      "criteria": [
+        {
+          "claim_id": "birch-cost",
+          "label": "Monthly cost at most INR 8,000",
+          "required": true
+        },
+        {
+          "claim_id": "birch-uptime",
+          "label": "Availability of at least 99.9%",
+          "required": true
+        },
+        {
+          "claim_id": "birch-setup",
+          "label": "Setup in four hours or less",
+          "required": false
+        },
+        {
+          "claim_id": "birch-backup",
+          "label": "At least 30 days of backup retention",
+          "required": false,
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

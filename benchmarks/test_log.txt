@@ -1,0 +1,29 @@
+test_exact_and_degenerate (test_algorithms.SolverTests.test_exact_and_degenerate) ... ok
+test_posterior (test_algorithms.SolverTests.test_posterior) ... ok
+test_routes (test_algorithms.SolverTests.test_routes) ... ok
+test_truth_tables (test_algorithms.SolverTests.test_truth_tables) ... ok
+test_vertices (test_algorithms.SolverTests.test_vertices) ... ok
+test_permissions_and_resource_limits (test_api.ServiceTests.test_permissions_and_resource_limits) ... ok
+test_cli_json_and_no_overwrite (test_cli_v2.CliV2.test_cli_json_and_no_overwrite) ... ok
+test_cli_markdown_and_input_protection (test_reason.DeliberateTests.test_cli_markdown_and_input_protection) ... ok
+test_dominant_option_can_win_with_incomplete_own_evidence (test_reason.DeliberateTests.test_dominant_option_can_win_with_incomplete_own_evidence) ... ok
+test_evidence_claims_require_consistent_relations (test_reason.DeliberateTests.test_evidence_claims_require_consistent_relations) ... ok
+test_evidence_queue_prioritizes_required_and_skips_blocked_options (test_reason.DeliberateTests.test_evidence_queue_prioritizes_required_and_skips_blocked_options) ... ok
+test_missing_verdict_unknown_does_not_pass (test_reason.DeliberateTests.test_missing_verdict_unknown_does_not_pass) ... ok
+test_observed_values_are_checked_against_claim_threshold (test_reason.DeliberateTests.test_observed_values_are_checked_against_claim_threshold) ... ok
+test_standalone_fixture_recommends_aster_and_retains_sources (test_reason.DeliberateTests.test_standalone_fixture_recommends_aster_and_retains_sources) ... ok
+test_tie_and_all_blocked_are_distinct (test_reason.DeliberateTests.test_tie_and_all_blocked_are_distinct) ... ok
+test_unlike_criteria_or_weights_are_incomparable (test_reason.DeliberateTests.test_unlike_criteria_or_weights_are_incomparable) ... ok
+test_unresolved_rival_can_prevent_recommendation (test_reason.DeliberateTests.test_unresolved_rival_can_prevent_recommendation) ... ok
+test_auto_and_abstention (test_runtime.RoutingTests.test_auto_and_abstention) ... ok
+test_failure_stop (test_runtime.RuntimeTests.test_failure_stop) ... ok
+test_history (test_runtime.RuntimeTests.test_history) ... ok
+test_missing_and_infeasible (test_runtime.RuntimeTests.test_missing_and_infeasible) ... ok
+test_replan_and_layers (test_runtime.RuntimeTests.test_replan_and_layers) ... ok
+test_v2_evidence (test_runtime.RuntimeTests.test_v2_evidence) ... ok
+test_validation (test_runtime.RuntimeTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.462s
+
+OK

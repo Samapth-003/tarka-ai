@@ -1,0 +1,112 @@
+{
+  "routing": {
+    "correct": 19,
+    "n": 20,
+    "accuracy": 0.95
+  },
+  "routing_errors": [
+    [
+      "find a boolean implication",
+      "logic",
+      null
+    ]
+  ],
+  "math": {
+    "correct": 60,
+    "n": 60,
+    "accuracy": 1
+  },
+  "logic": {
+    "correct": 30,
+    "n": 30,
+    "accuracy": 1
+  },
+  "evidence_checks": {
+    "correct": 3,
+    "n": 3,
+    "accuracy": 1
+  },
+  "direct_rank_only": {
+    "quality": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "median_ms": 0.13091300002088246
+  },
+  "serial": {
+    "task_accuracy": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "plan_structure": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "recovery": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "constraint_compliance": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "median_ms": 0.8759280000276704,
+    "mean_tool_calls": 4,
+    "tokens": 0,
+    "external_cost": 0
+  },
+  "parallel": {
+    "task_accuracy": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "plan_structure": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "recovery": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "constraint_compliance": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "median_ms": 0.9080715000209238,
+    "mean_tool_calls": 4,
+    "tokens": 0,
+    "external_cost": 0
+  },
+  "no_replanning": {
+    "task_accuracy": {
+      "correct": 0,
+      "n": 24,
+      "accuracy": 0
+    },
+    "plan_structure": {
+      "correct": 24,
+      "n": 24,
+      "accuracy": 1
+    },
+    "recovery": {
+      "correct": 0,
+      "n": 24,
+      "accuracy": 0
+    },
+    "constraint_compliance": null,
+    "median_ms": 0.4611564999095208,
+    "mean_tool_calls": 2,
+    "tokens": 0,
+    "external_cost": 0
+  },
+  "example_peak_python_bytes": 26047
+}

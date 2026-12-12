@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "TARKA v2",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tarka",
+      "args": [
+        "solve",
+        "examples/task.json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "TARKA sample",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tarka",
+      "args": [
+        "examples/decision.json",
+        "examples/verdicts.json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      },
+      "console": "integratedTerminal"
+    }
+  ]
+}
