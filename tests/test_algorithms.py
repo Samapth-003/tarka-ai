@@ -49,3 +49,10 @@ class SolverTests(unittest.TestCase):
         for bad in [dict(algorithm="eval"),dict(width=40),dict(heuristic={"x":20}),dict(edges=[["x","z",-1]])]:
             with self.assertRaises(ValueError):
                 search(dict(d,**bad))
+
+    def test_explicit_plus_sign_matches_pramaan_decimals(self):
+        self.assertEqual(number("+5"),5)
+        self.assertEqual(number("+0.5"),number("1/2"))
+        for bad in ("+","++5","+-5","5+"):
+            with self.assertRaises(ValueError):
+                number(bad)

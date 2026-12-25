@@ -5,12 +5,11 @@ import json
 from time import perf_counter
 import tracemalloc
 from statistics import mean,median
-from copy import deepcopy
 import sys
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"src"))
 from tarka import solve,rank
-from tarka.algorithms import logic,equation,optimize,search
+from tarka.algorithms import logic,equation,optimize
 from tarka.decision import gate
 from tarka.routing import route
 

@@ -7,7 +7,7 @@ import random
 import re
 
 def number(x):
-    if type(x) not in (str,int) or not re.fullmatch(r"-?\d{1,30}(?:\.\d{1,20}|/[1-9]\d{0,29})?",str(x)):
+    if type(x) not in (str,int) or not re.fullmatch(r"[+-]?\d{1,30}(?:\.\d{1,20}|/[1-9]\d{0,29})?",str(x)):
         raise ValueError("Expected small integers or exact decimals/fractions.")
     return F(x)
 
