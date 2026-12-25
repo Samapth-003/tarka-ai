@@ -1,5 +1,11 @@
 # Change log
 
+## Unreleased
+
+Numbers accept an explicit plus sign, as PRAMAAN does. A verified claim such as "+5%" no longer fails in the evidence gate.
+
+Installation steps no longer point at a wheel that is absent from the GitHub repository. Line endings are fixed per file type, and SHA256SUMS lists only files in the repository.
+
 ## 0.3.0
 
 Plans and runs bounded tasks with typed tools, exact solvers, evidence checks and decision ranking. Inspect which constraints ruled out an option and when a weight change would switch the result.

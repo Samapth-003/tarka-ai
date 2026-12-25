@@ -17,11 +17,11 @@ On Linux or macOS use `python3 scripts/demo.py` and `PYTHONPATH=src python3 -m t
 
 ## Python SDK
 
-From the repository root install the included wheel into a virtual environment. The core has no runtime dependencies beyond Python. The bundled model is included in the wheel.
+From the repository root install the project into a virtual environment. The core has no runtime dependencies beyond Python. The bundled model is installed with it.
 
 ```powershell
 py -3 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --no-index dist/tarka_ai-0.3.0-py3-none-any.whl
+.\.venv\Scripts\python.exe -m pip install .
 ```
 
 Select the virtual environment in VS Code, then run the example from the repository root.
@@ -86,8 +86,8 @@ docker build -t tarka-ai:0.3.0 .
 docker run --rm -e TARKA_API_KEY -p 127.0.0.1:8012:8000 tarka-ai:0.3.0
 ```
 
-If imports fail, select the interpreter where the wheel was installed, or use the source launcher. If port 8012 is busy, change both port references. With no package index the core demo and wheel still work. SQLite history creates its table automatically. Back up stored runs before changing schemas.
+If imports fail, select the interpreter where the project was installed, or use the source launcher. If port 8012 is busy, change both port references. With no package index the core demo still works. SQLite history creates its table automatically. Back up stored runs before changing schemas.
 
 ## Source history
 
-The download includes a local Git bundle with the original 0.2.0 snapshot and separate 0.3.0 commits. To inspect history, run `git clone repository.bundle ../tarka-history`. The wheel is distributed separately inside this ZIP. The bundle has no configured external origin. No publication is required.
+The release ZIP also carries `repository.bundle`, a local Git bundle with the original 0.2.0 snapshot and separate 0.3.0 commits, and a prebuilt wheel under `dist/`. Neither file is stored in the GitHub repository. With the ZIP, run `git clone repository.bundle ../tarka-history` to inspect history, or install the wheel offline with `python -m pip install --no-index dist/tarka_ai-0.3.0-py3-none-any.whl`.
